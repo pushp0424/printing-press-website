@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color-scheme: light; scroll-behavior: smooth; }
+body { background: #f8fafc; color: #071323; }
+::selection { background: #d5a642; color: #071323; }
+.focus-ring { @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-gold-500 focus-visible:ring-offset-2 focus-visible:ring-offset-white; }
+.input { @apply w-full rounded-md border border-slate-200 bg-white px-4 py-3 text-sm text-ink-950 outline-none transition focus:border-gold-500 focus:ring-2 focus:ring-gold-500/20; }
+.label { @apply text-sm font-semibold text-ink-900; }
